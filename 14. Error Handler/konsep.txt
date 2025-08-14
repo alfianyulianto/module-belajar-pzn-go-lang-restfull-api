@@ -1,0 +1,3 @@
+** Error Hanlder **
+- Ketika kita mengugunakan panic untuk validation maka kode program akan berhenti dan kita tidak tahu
+- Padahal kita tidak mau seperti itu, kita mau muncul pesan error validationnya

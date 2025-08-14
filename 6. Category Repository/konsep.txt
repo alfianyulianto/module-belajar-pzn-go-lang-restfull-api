@@ -1,0 +1,2 @@
+** Repository **
+- Merupakan layer akses ke domain (repesentasi dari table di database)

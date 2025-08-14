@@ -1,0 +1,4 @@
+** Category Domain **
+- Tergantung representasi orang
+- Ada yang bilang domain itu representasi dari database
+- Ada yang bilang entity

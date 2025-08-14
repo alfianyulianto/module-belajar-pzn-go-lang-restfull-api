@@ -1,0 +1,5 @@
+** Open API **
+- Ketika kita membuat RESTfull API alangkah baiknya kita membuat dokumetasi API terlebih dahulu
+- Sehingga ketika kita membuat aplikasinya sudah membua kita sudah mengikuti kontrak dari API
+
+file : apispec.json

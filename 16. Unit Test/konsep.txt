@@ -1,0 +1,8 @@
+** Unit Test **
+- Untuk tes kali ini kita fokus ke integration test
+- Jadi kita akan langsung hit api nya, jadi lebih ke integration test bukan unit test
+- Kita akan menggunakan testify
+- https://github.com/stretchr/testify
+
+** Database **
+- Idealnya ketika integration test kita membuat database tersendiri
